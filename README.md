@@ -1,42 +1,39 @@
-Lab1-AI-Git
+Lab1: Git and GitHub
 
 
 
-Git Version Control
-
-This project is created as part of Lab 1 to understand the basic concepts and operations of Git and GitHub.
 
 
+Objective:
 
-Objectives
-
-\- Understand version control.
-
-\- Learn basic Git commands.
-
-\- Create and manage a local Git repository.
-
-\- Upload and manage a project using GitHub.
+Understand basic version-control operations and use GitHub to store and manage a project repository.
 
 
 
-Tools Used
 
-\- Git
 
-\- GitHub
-
-\- Git Bash
+Description:
+This is a simple project to understand the basic concepts of version control and to learn how to use Git along with GitHub to manage project files, as a part of the Artificial Intelligence practical syllabus.
 
 
 
-Description
-
-This lab focuses on understanding the basic concepts of version control using Git and GitHub. It involves creating a local repository, managing project files, tracking changes, committing updates, and uploading the repository to GitHub.
 
 
+Tools Used:
+Git, Git Bash, GitHub
 
-Conclusion
 
-In this lab, we learned how to use Git for version control and GitHub for online repository management. We practiced initializing repositories, staging files, committing changes, viewing commit history, and pushing project updates to GitHub.
+
+
+
+What We Achieved:
+In this lab, we used Git for version control and GitHub for online repository management. We created and initialized a local Git repository, learned to track and commit changes and then view and maintain the commit history.
+Afterwards, we also connected the local repo to GitHub and pushed and updated the project into it while synchronizing the changes with remote repositories.
+
+
+
+* Created the README file.
+* Completed initial commit.
+* Connected to Local repository in GitHub.
+* Project uploaded and changes pushed after update in GitHub.
 
